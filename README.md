@@ -1,4 +1,4 @@
-<div align="center">
+<div align="left">
 
 <img src="./1000006415-removebg-preview.png" alt="Md Mithun Hossain" width="210"/>
 

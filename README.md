@@ -11,7 +11,7 @@ from research on how LLMs represent facts to production-grade agentic platforms.
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://mithun667.github.io/Personal-portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://mithun667.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mithun751/)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Research-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=U1g-UKkAAAAJ&hl=en)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mhosen751@gmail.com)
@@ -91,7 +91,7 @@ from research on how LLMs represent facts to production-grade agentic platforms.
 
 ### 🤝 Open to Research Collaboration & AI Engineering Roles
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mithun667.github.io-000000?style=flat-square&logo=githubpages)](https://mithun667.github.io/Personal-portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mithun667.github.io-000000?style=flat-square&logo=githubpages)](https://mithun667.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mithun_Hossain-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mithun751/)
 [![Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar)](https://scholar.google.com/citations?user=U1g-UKkAAAAJ&hl=en)
 
